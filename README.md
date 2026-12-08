@@ -63,9 +63,8 @@ from the showcase.
 
 ## Media and Publication Scope
 
-The gallery includes the current 23 screenshots. Before the first public push,
-confirm rights for any third-party images, text or learning materials visible in
-them. Full worlds, saves, personal profiles, server configuration and complete
-client bundles are intentionally excluded from this repository. Screenshots and
-clips should distinguish working prototype features from planned or unverified
-ones.
+The published gallery contains 23 selected screenshots. Review rights before
+adding further third-party images, text or learning materials. Full worlds,
+saves, personal profiles, server configuration and complete client bundles are
+intentionally excluded from this repository. Screenshots and clips should
+distinguish working prototype features from planned or unverified ones.

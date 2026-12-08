@@ -6,8 +6,8 @@ All 23 screenshots from the prototype. Click an image to view it at full size.
 Captions group scenes by mechanic and location; English text shown on the
 learning materials is part of the screenshot.
 
-This gallery is a draft. Before the first public push, confirm rights to any
-third-party images, text and works visible in the screenshots.
+This published gallery contains 23 selected screenshots. Review rights before
+adding further third-party images, text or works.
 
 ## Cards and Answer Input
 
