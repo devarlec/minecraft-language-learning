@@ -1,0 +1,57 @@
+# Minecraft worlds, player data and server/runtime state
+world/
+world_*/
+saves/
+server_snapshot/
+plugins/
+py_updownload/
+logs/
+crash-reports/
+/screenshots/
+usercache.json
+servers.dat
+servers.dat_old
+options.txt
+*.mca
+*.dat
+*.db
+*.sqlite
+*.sqlite3
+server.properties
+whitelist.json
+ops.json
+
+# Game resource packs and client/server bundles
+resourcepacks/
+shaderpacks/
+client-builds/
+
+# Client/server bundles and generated binaries
+mods/
+mods_disabled/
+runtime/
+assets/
+libraries/
+versions/
+*.jar
+*.zip
+*.tar.gz
+
+# Local credentials and profile files
+config.json
+.env
+.env.*
+player.txt
+YourName.txt
+YourUUID.txt
+*api_key*
+login.txt
+*.pem
+*.key
+
+# Raw video stays on the video host; commit only reviewed small previews if needed
+media/video/raw/
+*.mp4
+*.mov
+*.mkv
+*.webm
